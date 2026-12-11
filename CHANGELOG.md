@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.5.0 (2026-12-11)
+
+### 🔀 Merged Pull Requests
+- ✨ feat: pass a project to preselect on the OAuth consent screen [#17](https://github.com/localazy/generic-connector-client/pull/17)
+
+### ✨ Features
+- pass a project to preselect on the OAuth consent screen (*[77ca313](https://github.com/localazy/generic-connector-client/commit/77ca313038bdb42a41c6a4b5491c767a9250899e)*) (*[#17](https://github.com/localazy/generic-connector-client/pull/17)*)
+
+### ❤️ Contributors
+- [*Daniel Charvat*](https://github.com/elisiondan)
+
 ## 0.4.1 (2026-07-14)
 
 ### 🔀 Merged Pull Requests

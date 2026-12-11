@@ -54,4 +54,11 @@ export type OAuthAuthorizationUrlRequest = {
    * The minimal user role for the project.
    */
   minimalRole?: MinimalRole;
+
+  /**
+   * Optional project to authorize, for project scopes only.
+   * The consent screen shows it in place of the project picker; a missing project, no access
+   * or a role below `minimalRole` is an error on that screen.
+   */
+  projectId?: string;
 };

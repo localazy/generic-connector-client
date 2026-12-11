@@ -33,6 +33,9 @@ export function getOAuthAuthorizationUrl(query: OAuthAuthorizationUrlRequest, ba
   if (query.minimalRole) {
     params.append('minimal_role', query.minimalRole);
   }
+  if (query.projectId) {
+    params.append('project_id', query.projectId);
+  }
 
   const localUrl = baseUrl || 'https://localazy.com';
   const doesUrlContainPath = new URL(localUrl).pathname !== '/';
